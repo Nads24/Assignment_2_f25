@@ -8,105 +8,125 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.shape.Rectangle?>
 <?import javafx.scene.text.Font?>
 
-<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Main.MarathonRaceController">
-   <children>
-      <HBox prefHeight="300.0" prefWidth="200.0">
-         <children>
-            <Label prefHeight="300.0" prefWidth="50.0" style="-fx-border-color: black; -fx-background-color: white;" text="START" textAlignment="CENTER" wrapText="true">
-               <font>
-                  <Font name="Broadway" size="28.0" />
-               </font>
-               <HBox.margin>
-                  <Insets />
-               </HBox.margin>
-               <padding>
-                  <Insets bottom="10.0" left="15.0" right="15.0" top="10.0" />
-               </padding>
-            </Label>
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#b3ffd8" height="300.0" stroke="BLACK" strokeType="INSIDE" width="25.0" />
-            <Pane fx:id="runnerPane" prefHeight="300.0" prefWidth="804.0">
-               <children>
-                  <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="60.0" stroke="BLACK" strokeType="INSIDE" width="473.0" />
-                  <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="60.0" layoutY="60.0" stroke="BLACK" strokeType="INSIDE" width="473.0" />
-                  <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="60.0" layoutY="120.0" stroke="BLACK" strokeType="INSIDE" width="473.0" />
-                  <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="60.0" layoutY="180.0" stroke="BLACK" strokeType="INSIDE" width="473.0" />
-                  <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="60.0" layoutY="240.0" stroke="BLACK" strokeType="INSIDE" width="473.0" />
-               </children>
-            </Pane>
-            <GridPane fx:id="finishPane" prefHeight="300.0" style="-fx-background-color: white;">
-              <columnConstraints>
-                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-                  <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
-              </columnConstraints>
-              <rowConstraints>
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
-              </rowConstraints>
-            </GridPane>
-            <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#000d05" height="300.0" stroke="BLACK" strokeType="INSIDE" width="42.0" />
-         </children>
-      </HBox>
-      <HBox prefHeight="100.0" prefWidth="200.0">
-         <children>
-            <Pane prefHeight="200.0" prefWidth="300.0" style="-fx-background-color: blue; -fx-border-color: black;">
-               <children>
-                  <Button fx:id="startButton" layoutX="26.0" layoutY="25.0" mnemonicParsing="false" prefHeight="38.0" prefWidth="64.0" style="-fx-background-color: lime; -fx-border-color: black;" text="Start">
-                     <font>
-                        <Font name="Cambria" size="18.0" />
-                     </font></Button>
-                  <Button fx:id="pauseButton" layoutX="209.0" layoutY="25.0" mnemonicParsing="false" prefHeight="38.0" prefWidth="64.0" style="-fx-background-color: red; -fx-border-color: black; -fx-text-fill: white;" text="Pause">
-                     <font>
-                        <Font name="Cambria" size="14.0" />
-                     </font></Button>
-                  <Button fx:id="exitButton" layoutX="123.0" layoutY="25.0" mnemonicParsing="false" prefHeight="38.0" prefWidth="55.0" style="-fx-background-color: red; -fx-border-color: black; -fx-text-fill: white;" text="Exit">
-                     <font>
-                        <Font name="Cambria" size="15.0" />
-                     </font></Button>
-               </children>
-            </Pane>
-            <Pane prefHeight="200.0" prefWidth="300.0" style="-fx-background-color: white; -fx-border-color: black;">
-               <children>
-                  <Label fx:id="resultLabel" prefHeight="100.0" prefWidth="300.0" text="Label" wrapText="true">
-                     <padding>
-                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
-                     </padding>
-                     <font>
-                        <Font name="Broadway" size="12.0" />
-                     </font>
-                  </Label>
-               </children>
-               <HBox.margin>
-                  <Insets />
-               </HBox.margin>
-               <padding>
-                  <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
-               </padding>
-            </Pane>
-         </children>
-      </HBox>
-   </children>
-</VBox>
+<StackPane prefHeight="498.0" prefWidth="651.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Main.MarathonRaceController">
+
+    <children>
+
+        
+        <VBox maxHeight="400" maxWidth="600" minHeight="400" minWidth="600" prefHeight="400" prefWidth="600" spacing="10">
+
+            <!-- TOP SECTION -->
+            <HBox spacing="0">
+
+                
+                <Label minWidth="50" prefHeight="316.0" prefWidth="50" style="-fx-border-color: black; -fx-background-color: white;" text="START" textAlignment="CENTER" wrapText="true">
+                    <font><Font name="Broadway" size="28" /></font>
+                    <padding><Insets bottom="10" left="15" right="15" top="10" /></padding>
+                </Label>
+
+               
+                <Rectangle arcHeight="5" arcWidth="5" fill="#b3ffd8" stroke="BLACK" strokeType="INSIDE" width="25" />
+
+                
+                <Pane fx:id="runnerPane" style="-fx-background-color: transparent;" HBox.hgrow="ALWAYS">
+                    <children>
+
+                        
+                        <Rectangle fill="#cccccc" height="2" layoutY="60" width="450.0" />
+                        <Rectangle fill="#cccccc" height="2" layoutY="120" width="450.0" />
+                        <Rectangle fill="#cccccc" height="2" layoutY="180" width="450.0" />
+                        <Rectangle fill="#cccccc" height="2" layoutY="240" width="450.0" />
+                        <Rectangle fill="#cccccc" height="2" layoutY="300" width="450.0" />
+
+                        
+                        <Rectangle arcHeight="5" arcWidth="5" fill="WHITE" height="60" layoutY="5" stroke="BLACK" strokeType="INSIDE" />
+                        <Rectangle arcHeight="5" arcWidth="5" fill="WHITE" height="60" layoutY="65" stroke="BLACK" strokeType="INSIDE" />
+                        <Rectangle arcHeight="5" arcWidth="5" fill="WHITE" height="60" layoutY="125" stroke="BLACK" strokeType="INSIDE" />
+                        <Rectangle arcHeight="5" arcWidth="5" fill="WHITE" height="60" layoutY="185" stroke="BLACK" strokeType="INSIDE" />
+                        <Rectangle arcHeight="5" arcWidth="5" fill="WHITE" height="60" layoutY="245" stroke="BLACK" strokeType="INSIDE" />
+
+                        
+                        <Rectangle fx:id="runner1" arcHeight="5" arcWidth="5" fill="red" height="40" layoutY="15" width="50" />
+                        <Rectangle fx:id="runner2" arcHeight="5" arcWidth="5" fill="blue" height="40" layoutY="75" width="50" />
+                        <Rectangle fx:id="runner3" arcHeight="5" arcWidth="5" fill="green" height="40" layoutY="135" width="50" />
+                        <Rectangle fx:id="runner4" arcHeight="5" arcWidth="5" fill="yellow" height="40" layoutY="195" width="50" />
+                        <Rectangle fx:id="runner5" arcHeight="5" arcWidth="5" fill="purple" height="40" layoutY="255" width="50" />
+                    </children>
+                </Pane>
+
+                
+                <GridPane fx:id="finishPane" minWidth="80" prefWidth="80" style="-fx-background-color: white;" HBox.hgrow="NEVER">
+                    <columnConstraints>
+                        <ColumnConstraints percentWidth="25" />
+                        <ColumnConstraints percentWidth="25" />
+                        <ColumnConstraints percentWidth="25" />
+                        <ColumnConstraints percentWidth="25" />
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                        <RowConstraints percentHeight="5" />
+                    </rowConstraints>
+                </GridPane>
+
+                
+                <Rectangle arcHeight="5" arcWidth="5" fill="#000d05" stroke="BLACK" strokeType="INSIDE" width="42" />
+            </HBox>
+
+            
+            <HBox prefHeight="71.0" prefWidth="600.0" spacing="10">
+
+                
+                <Pane prefHeight="96.0" prefWidth="291.0" style="-fx-background-color: blue; -fx-border-color: black;" HBox.hgrow="ALWAYS">
+                    <children>
+                        <Button fx:id="startButton" layoutX="22.0" layoutY="17.0" prefHeight="38" prefWidth="64" style="-fx-background-color: lime; -fx-border-color: black;" text="Start">
+                            <font><Font name="Cambria" size="18" /></font>
+                        </Button>
+
+                        <Button fx:id="pauseButton" layoutX="205.0" layoutY="17.0" prefHeight="38" prefWidth="64" style="-fx-background-color: red; -fx-border-color: black; -fx-text-fill: white;" text="Pause">
+                            <font><Font name="Cambria" size="14" /></font>
+                        </Button>
+
+                        <Button fx:id="exitButton" layoutX="119.0" layoutY="17.0" prefHeight="38" prefWidth="55" style="-fx-background-color: red; -fx-border-color: black; -fx-text-fill: white;" text="Exit">
+                            <font><Font name="Cambria" size="15" /></font>
+                        </Button>
+                    </children>
+                </Pane>
+
+                
+                <Pane prefHeight="200.0" prefWidth="300.0" style="-fx-background-color: white; -fx-border-color: black;" HBox.hgrow="ALWAYS">
+                    <children>
+                        <Label fx:id="resultLabel" prefWidth="300" text="Label" wrapText="true">
+                            <font><Font name="Broadway" size="12" /></font>
+                            <padding><Insets bottom="10" left="10" right="10" top="10" /></padding>
+                        </Label>
+                    </children>
+                </Pane>
+
+            </HBox>
+
+        </VBox>
+
+    </children>
+</StackPane>
